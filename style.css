@@ -6,7 +6,7 @@
   font-family: Arial, sans-serif;
 }
 
-/* Atur body agar container bisa berada di tengah layar */
+/* Atur body agar container berada di tengah */
 body {
   width: 100%;
   height: 100vh;
@@ -14,20 +14,19 @@ body {
   justify-content: center;
   align-items: center;
   background-color: #f0f0f0;
-  overflow-x: hidden; /* Mencegah scroll horizontal di HP */
+  overflow-x: hidden;
 }
 
-/* Container Umum untuk Login & Register */
+/* Container Utama */
 .login-container,
 .register-container {
-  width: 90%; /* Lebar responsif untuk perangkat mobile */
-  max-width: 350px; /* Batas maksimal lebar */
+  width: 90%;
+  max-width: 350px;
   height: auto;
   padding: 25px;
-  background: url("baground.png") no-repeat center center;
+  background: url("images/baground.png") no-repeat center center;
   background-size: cover;
   border-radius: 15px;
-  overflow: hidden;
   position: relative;
   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
 }
@@ -41,13 +40,13 @@ body {
   left: 10px;
   cursor: pointer;
   transform: rotate(180deg);
-  transition: opacity 0.2s ease; /* Efek transisi halus */
+  transition: opacity 0.2s ease;
 }
 .back-icon:hover {
   opacity: 0.8;
 }
 
-/* Ikon Pojok Atas Kanan */
+/* Ikon Pojok Kanan Atas */
 .top-right-icons {
   position: absolute;
   top: 10px;
@@ -56,7 +55,6 @@ body {
 .misc-icon {
   width: 20px;
   height: 20px;
-  margin-left: 8px;
   cursor: pointer;
   transition: opacity 0.2s ease;
 }
@@ -77,7 +75,6 @@ body {
   display: flex;
   margin-bottom: 20px;
 }
-/* Style untuk tombol dan tautan di tab */
 .tab {
   width: 50%;
   padding: 10px;
@@ -85,8 +82,6 @@ body {
   font-size: 14px;
   cursor: pointer;
   text-align: center;
-  text-decoration: none;
-  color: inherit;
   transition: background-color 0.2s ease;
 }
 .active-tab {
@@ -103,7 +98,7 @@ body {
   color: #6c757d;
 }
 .inactive-tab:hover {
-  background-color: #dee2e6; /* Efek hover pada tab tidak aktif */
+  background-color: #dee2e6;
 }
 
 /* Teks Label */
@@ -111,14 +106,24 @@ body {
   display: block;
   font-size: 12px;
   color: #495057;
+  margin: 10px 0 5px 0;
+}
+
+/* Grup Input Umum */
+.input-group {
+  display: flex;
+  align-items: center;
   margin-bottom: 5px;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 0 5px;
 }
 
 /* Grup Input Nomor Telepon */
 .phone-input-group {
   display: flex;
   align-items: center;
-  margin-bottom: 15px;
+  margin-bottom: 5px;
   background-color: #fff;
   border-radius: 4px;
   padding: 0 5px;
@@ -133,15 +138,15 @@ body {
   background: transparent;
   font-size: 14px;
   margin-right: 5px;
-  cursor: pointer;
   outline: none;
+  cursor: pointer;
 }
 
 /* Grup Input Email */
 .email-input-group {
   display: flex;
   align-items: center;
-  margin-bottom: 15px;
+  margin-bottom: 5px;
   background-color: #fff;
   border-radius: 4px;
   padding: 0 5px;
@@ -151,7 +156,7 @@ body {
 .password-input-group {
   display: flex;
   align-items: center;
-  margin-bottom: 10px;
+  margin-bottom: 5px;
   background-color: #fff;
   border-radius: 4px;
   padding: 0 5px;
@@ -160,7 +165,6 @@ body {
   width: 20px;
   height: 20px;
   cursor: pointer;
-  user-select: none;
   transition: opacity 0.2s ease;
 }
 .eye-icon:hover {
@@ -174,21 +178,7 @@ body {
   border: none;
   font-size: 14px;
   outline: none;
-  min-height: 40px; /* Agar tinggi input konsisten */
-}
-
-/* Link Lupa Password */
-.forgot-link {
-  display: block;
-  text-align: right;
-  font-size: 12px;
-  color: #007bff;
-  text-decoration: none;
-  margin-bottom: 25px;
-  transition: color 0.2s ease;
-}
-.forgot-link:hover {
-  color: #0056b3; /* Warna lebih gelap saat hover */
+  min-height: 40px;
 }
 
 /* Tombol Umum */
@@ -199,26 +189,9 @@ body {
   border-radius: 8px;
   font-size: 14px;
   cursor: pointer;
-  margin-bottom: 15px;
+  margin: 15px 0 10px 0;
   transition: opacity 0.2s ease;
 }
-.login-btn {
-  background-color: #007bff;
-  color: #fff;
-}
-.login-btn:hover {
-  opacity: 0.9;
-}
-.register-btn {
-  background-color: #fff;
-  color: #000;
-  border: 1px solid #dee2e6;
-}
-.register-btn:hover {
-  background-color: #f8f9fa;
-}
-
-/* Tombol Khusus Register (Kirim Kode Verifikasi) */
 .code-btn {
   background-color: #28a745;
   color: #fff;
@@ -232,7 +205,7 @@ body {
   font-size: 12px;
   color: #495057;
   text-align: center;
-  line-height: 1.5; /* Jarak antar baris lebih nyaman dibaca */
+  line-height: 1.5;
 }
 .link-text {
   color: #007bff;
@@ -245,6 +218,5 @@ body {
 
 /* Form Register */
 .register-form {
-  display: block;
   width: 100%;
 }

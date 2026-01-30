@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Gmail</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <!-- Ikon Kembali ke index.html -->
+      <a href="index.html">
+        <img src="login kearah kanan.png" alt="Kembali" class="back-icon" />
+      </a>
+
+      <!-- Ikon Pojok Atas Kanan -->
+      <div class="top-right-icons">
+        <img src="logo internet.png" alt="Internet" class="misc-icon" />
+      </div>
+
+      <!-- Logo Utama -->
+      <img src="logo.png" alt="Aplikasi Logo" class="main-logo" />
+
+      <!-- Tab Group -->
+      <div class="tab-group">
+        <a href="index.html" class="tab inactive-tab">Phone number</a>
+        <button class="tab active-tab">Gmail</button>
+      </div>
+
+      <!-- Input Email -->
+      <label class="label-text">your email address</label>
+      <div class="email-input-group">
+        <input
+          type="email"
+          placeholder="Please enter"
+          class="input-field"
+          required
+        />
+      </div>
+
+      <!-- Input Password -->
+      <label class="label-text">Login password</label>
+      <div class="password-input-group">
+        <input
+          type="password"
+          placeholder="Please enter password"
+          class="input-field password-field"
+          id="passwordField"
+          required
+        />
+        <img
+          src="logo mata tertutub.png"
+          alt="Lihat Password"
+          class="eye-icon"
+          id="eyeIcon"
+        />
+      </div>
+
+      <!-- Link Lupa Password -->
+      <a href="#" class="forgot-link">Forget the password?</a>
+
+      <!-- Tombol Login & Register -->
+      <button class="btn login-btn">Log in</button>
+      <button
+        class="btn register-btn"
+        onclick="window.location.href = 'Register.html'"
+      >
+        Register
+      </button>
+
+      <!-- Teks Agreement -->
+      <p class="agreement-text">
+        Continue to agree <a href="#" class="link-text">Agreement</a> And
+        <a href="#" class="link-text">Privacy</a>
+      </p>
+    </div>
+
+    <!-- Script Fitur Mata Password -->
+    <script>
+      const passwordField = document.getElementById("passwordField");
+      const eyeIcon = document.getElementById("eyeIcon");
+
+      eyeIcon.addEventListener("click", () => {
+        const isHidden = passwordField.type === "password";
+        passwordField.type = isHidden ? "text" : "password";
+        eyeIcon.src = isHidden
+          ? "logo mata kebuka.png"
+          : "logo mata tertutub.png";
+        eyeIcon.alt = isHidden ? "Sembunyikan Password" : "Lihat Password";
+      });
+    </script>
+  </body>
+</html>

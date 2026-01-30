@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="register-container">
+      <!-- Ikon Kembali ke index.html -->
+      <a href="index.html">
+        <img src="login kearah kanan.png" alt="Kembali" class="back-icon" />
+      </a>
+
+      <!-- Ikon Pojok Atas Kanan -->
+      <div class="top-right-icons">
+        <img src="logo internet.png" alt="Internet" class="misc-icon" />
+      </div>
+
+      <!-- Logo Utama -->
+      <img src="logo.png" alt="Aplikasi Logo" class="main-logo" />
+
+      <!-- Tab Group -->
+      <div class="tab-group">
+        <button class="tab active-tab" id="phone-tab">Phone number</button>
+        <button class="tab inactive-tab" id="mail-tab">Gmail</button>
+      </div>
+
+      <!-- Form Pendaftaran dengan Nomor Telepon -->
+      <form id="phone-form" class="register-form active">
+        <label class="label-text">your mobile number</label>
+        <div class="phone-input-group">
+          <img
+            src="logo bendera.png"
+            alt="Bendera Indonesia"
+            class="flag-icon"
+          />
+          <select class="country-code">
+            <option value="+62">+62</option>
+          </select>
+          <input
+            type="tel"
+            placeholder="Please enter"
+            class="input-field"
+            required
+          />
+        </div>
+        <button
+          type="button"
+          class="btn code-btn"
+          onclick="sendVerificationCode()"
+        >
+          Get verification code
+        </button>
+      </form>
+
+      <!-- Form Pendaftaran dengan Email -->
+      <form id="mail-form" class="register-form" style="display: none">
+        <label class="label-text">your email address</label>
+        <div class="email-input-group">
+          <input
+            type="email"
+            placeholder="Please enter"
+            class="input-field"
+            required
+          />
+        </div>
+        <button
+          type="button"
+          class="btn code-btn"
+          onclick="sendVerificationCode()"
+        >
+          Get verification code
+        </button>
+      </form>
+
+      <!-- Teks Agreement -->
+      <p class="agreement-text">
+        Continue to agree <a href="#" class="link-text">Agreement</a> And
+        <a href="#" class="link-text">Privacy</a>
+      </p>
+    </div>
+
+    <!-- Script untuk Tab & Kirim Kode Verifikasi -->
+    <script>
+      // Ganti Tab Phone/Mail
+      const phoneTab = document.getElementById("phone-tab");
+      const mailTab = document.getElementById("mail-tab");
+      const phoneForm = document.getElementById("phone-form");
+      const mailForm = document.getElementById("mail-form");
+
+      phoneTab.addEventListener("click", () => {
+        phoneTab.classList.add("active-tab");
+        phoneTab.classList.remove("inactive-tab");
+        mailTab.classList.add("inactive-tab");
+        mailTab.classList.remove("active-tab");
+        phoneForm.style.display = "block";
+        mailForm.style.display = "none";
+      });
+
+      mailTab.addEventListener("click", () => {
+        mailTab.classList.add("active-tab");
+        mailTab.classList.remove("inactive-tab");
+        phoneTab.classList.add("inactive-tab");
+        phoneTab.classList.remove("active-tab");
+        mailForm.style.display = "block";
+        phoneForm.style.display = "none";
+      });
+
+      // Fungsi Kirim Kode Verifikasi
+      function sendVerificationCode() {
+        alert(
+          "Verification code has been sent! Please check your phone/email.",
+        );
+        // Tambahkan logika kirim kode sesuai kebutuhan (misal ke backend)
+      }
+    </script>
+  </body>
+</html>

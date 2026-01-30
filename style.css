@@ -1,0 +1,250 @@
+/* Reset Default Style */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Atur body agar container bisa berada di tengah layar */
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  overflow-x: hidden; /* Mencegah scroll horizontal di HP */
+}
+
+/* Container Umum untuk Login & Register */
+.login-container,
+.register-container {
+  width: 90%; /* Lebar responsif untuk perangkat mobile */
+  max-width: 350px; /* Batas maksimal lebar */
+  height: auto;
+  padding: 25px;
+  background: url("baground.png") no-repeat center center;
+  background-size: cover;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Ikon Kembali */
+.back-icon {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+  transform: rotate(180deg);
+  transition: opacity 0.2s ease; /* Efek transisi halus */
+}
+.back-icon:hover {
+  opacity: 0.8;
+}
+
+/* Ikon Pojok Atas Kanan */
+.top-right-icons {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.misc-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+.misc-icon:hover {
+  opacity: 0.8;
+}
+
+/* Logo Utama */
+.main-logo {
+  display: block;
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 25px auto;
+}
+
+/* Grup Tab */
+.tab-group {
+  display: flex;
+  margin-bottom: 20px;
+}
+/* Style untuk tombol dan tautan di tab */
+.tab {
+  width: 50%;
+  padding: 10px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.2s ease;
+}
+.active-tab {
+  background-color: #fff;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  border-bottom: 2px solid #007bff;
+  font-weight: bold;
+}
+.inactive-tab {
+  background-color: #e9ecef;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  color: #6c757d;
+}
+.inactive-tab:hover {
+  background-color: #dee2e6; /* Efek hover pada tab tidak aktif */
+}
+
+/* Teks Label */
+.label-text {
+  display: block;
+  font-size: 12px;
+  color: #495057;
+  margin-bottom: 5px;
+}
+
+/* Grup Input Nomor Telepon */
+.phone-input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 0 5px;
+}
+.flag-icon {
+  width: 18px;
+  height: 12px;
+  margin-right: 5px;
+}
+.country-code {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  margin-right: 5px;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Grup Input Email */
+.email-input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 0 5px;
+}
+
+/* Grup Input Password */
+.password-input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 0 5px;
+}
+.eye-icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.2s ease;
+}
+.eye-icon:hover {
+  opacity: 0.8;
+}
+
+/* Input Field Umum */
+.input-field {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+  min-height: 40px; /* Agar tinggi input konsisten */
+}
+
+/* Link Lupa Password */
+.forgot-link {
+  display: block;
+  text-align: right;
+  font-size: 12px;
+  color: #007bff;
+  text-decoration: none;
+  margin-bottom: 25px;
+  transition: color 0.2s ease;
+}
+.forgot-link:hover {
+  color: #0056b3; /* Warna lebih gelap saat hover */
+}
+
+/* Tombol Umum */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: opacity 0.2s ease;
+}
+.login-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+.login-btn:hover {
+  opacity: 0.9;
+}
+.register-btn {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #dee2e6;
+}
+.register-btn:hover {
+  background-color: #f8f9fa;
+}
+
+/* Tombol Khusus Register (Kirim Kode Verifikasi) */
+.code-btn {
+  background-color: #28a745;
+  color: #fff;
+}
+.code-btn:hover {
+  opacity: 0.9;
+}
+
+/* Teks Agreement */
+.agreement-text {
+  font-size: 12px;
+  color: #495057;
+  text-align: center;
+  line-height: 1.5; /* Jarak antar baris lebih nyaman dibaca */
+}
+.link-text {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.link-text:hover {
+  color: #0056b3;
+}
+
+/* Form Register */
+.register-form {
+  display: block;
+  width: 100%;
+}

@@ -60,20 +60,38 @@
         </div>
 
         <label class="label-text">Password</label>
-        <input
-          type="password"
-          placeholder="Create your password"
-          class="input-field"
-          required
-        />
+        <div class="password-input-group">
+          <input
+            type="password"
+            placeholder="Create your password"
+            class="input-field password-field"
+            id="regPassword"
+            required
+          />
+          <img
+            src="images/logo mata tertutub.png"
+            alt="Lihat Password"
+            class="eye-icon"
+            id="regEyeIcon"
+          />
+        </div>
 
         <label class="label-text">Confirm password</label>
-        <input
-          type="password"
-          placeholder="Re-enter your password"
-          class="input-field"
-          required
-        />
+        <div class="password-input-group">
+          <input
+            type="password"
+            placeholder="Re-enter your password"
+            class="input-field password-field"
+            id="regConfirmPassword"
+            required
+          />
+          <img
+            src="images/logo mata tertutub.png"
+            alt="Lihat Password"
+            class="eye-icon"
+            id="regConfirmEyeIcon"
+          />
+        </div>
 
         <button
           type="button"
@@ -105,20 +123,38 @@
         </div>
 
         <label class="label-text">Password</label>
-        <input
-          type="password"
-          placeholder="Create your password"
-          class="input-field"
-          required
-        />
+        <div class="password-input-group">
+          <input
+            type="password"
+            placeholder="Create your password"
+            class="input-field password-field"
+            id="mailPassword"
+            required
+          />
+          <img
+            src="images/logo mata tertutub.png"
+            alt="Lihat Password"
+            class="eye-icon"
+            id="mailEyeIcon"
+          />
+        </div>
 
         <label class="label-text">Confirm password</label>
-        <input
-          type="password"
-          placeholder="Re-enter your password"
-          class="input-field"
-          required
-        />
+        <div class="password-input-group">
+          <input
+            type="password"
+            placeholder="Re-enter your password"
+            class="input-field password-field"
+            id="mailConfirmPassword"
+            required
+          />
+          <img
+            src="images/logo mata tertutub.png"
+            alt="Lihat Password"
+            class="eye-icon"
+            id="mailConfirmEyeIcon"
+          />
+        </div>
 
         <button
           type="button"
@@ -131,8 +167,77 @@
 
       <!-- Teks Agreement -->
       <p class="agreement-text">
-        Continue to agree <a href="#" class="link-text"></a>
+        Continue to agree <a href="#" class="link-text">Agreement</a> And
+        <a href="#" class="link-text">Privacy</a>
       </p>
     </div>
+
+    <!-- Script untuk ganti tab & ikon mata password -->
+    <script>
+      // Fitur ganti tab Phone/Mail
+      const phoneTab = document.getElementById('phone-tab');
+      const mailTab = document.getElementById('mail-tab');
+      const phoneForm = document.getElementById('phone-form');
+      const mailForm = document.getElementById('mail-form');
+
+      phoneTab.addEventListener('click', () => {
+        phoneTab.classList.add('active-tab');
+        phoneTab.classList.remove('inactive-tab');
+        mailTab.classList.add('inactive-tab');
+        mailTab.classList.remove('active-tab');
+        phoneForm.style.display = 'block';
+        mailForm.style.display = 'none';
+      });
+
+      mailTab.addEventListener('click', () => {
+        mailTab.classList.add('active-tab');
+        mailTab.classList.remove('inactive-tab');
+        phoneTab.classList.add('inactive-tab');
+        phoneTab.classList.remove('active-tab');
+        mailForm.style.display = 'block';
+        phoneForm.style.display = 'none';
+      });
+
+      // Fitur ikon mata untuk password Phone Form
+      const regPassword = document.getElementById('regPassword');
+      const regEyeIcon = document.getElementById('regEyeIcon');
+      const regConfirmPassword = document.getElementById('regConfirmPassword');
+      const regConfirmEyeIcon = document.getElementById('regConfirmEyeIcon');
+
+      regEyeIcon.addEventListener('click', () => {
+        const isHidden = regPassword.type === 'password';
+        regPassword.type = isHidden ? 'text' : 'password';
+        regEyeIcon.src = isHidden ? 'images/logo mata kebuka.png' : 'images/logo mata tertutub.png';
+      });
+
+      regConfirmEyeIcon.addEventListener('click', () => {
+        const isHidden = regConfirmPassword.type === 'password';
+        regConfirmPassword.type = isHidden ? 'text' : 'password';
+        regConfirmEyeIcon.src = isHidden ? 'images/logo mata kebuka.png' : 'images/logo mata tertutub.png';
+      });
+
+      // Fitur ikon mata untuk password Mail Form
+      const mailPassword = document.getElementById('mailPassword');
+      const mailEyeIcon = document.getElementById('mailEyeIcon');
+      const mailConfirmPassword = document.getElementById('mailConfirmPassword');
+      const mailConfirmEyeIcon = document.getElementById('mailConfirmEyeIcon');
+
+      mailEyeIcon.addEventListener('click', () => {
+        const isHidden = mailPassword.type === 'password';
+        mailPassword.type = isHidden ? 'text' : 'password';
+        mailEyeIcon.src = isHidden ? 'images/logo mata kebuka.png' : 'images/logo mata tertutub.png';
+      });
+
+      mailConfirmEyeIcon.addEventListener('click', () => {
+        const isHidden = mailConfirmPassword.type === 'password';
+        mailConfirmPassword.type = isHidden ? 'text' : 'password';
+        mailConfirmEyeIcon.src = isHidden ? 'images/logo mata kebuka.png' : 'images/logo mata tertutub.png';
+      });
+
+      // Fungsi placeholder untuk kirim kode verifikasi
+      function sendVerificationCode() {
+        alert('Verification code sent!');
+      }
+    </script>
   </body>
 </html>

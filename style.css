@@ -109,16 +109,6 @@ body {
   margin: 10px 0 5px 0;
 }
 
-/* Grup Input Umum */
-.input-group {
-  display: flex;
-  align-items: center;
-  margin-bottom: 5px;
-  background-color: #fff;
-  border-radius: 4px;
-  padding: 0 5px;
-}
-
 /* Grup Input Nomor Telepon */
 .phone-input-group {
   display: flex;
@@ -192,12 +182,43 @@ body {
   margin: 15px 0 10px 0;
   transition: opacity 0.2s ease;
 }
+/* Tombol Login */
+.login-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+.login-btn:hover {
+  opacity: 0.9;
+}
+/* Tombol Register */
+.register-btn {
+  background-color: #fff;
+  color: #007bff;
+  border: 1px solid #007bff;
+}
+.register-btn:hover {
+  background-color: #f8f9fa;
+}
+/* Tombol Kode Verifikasi */
 .code-btn {
   background-color: #28a745;
   color: #fff;
 }
 .code-btn:hover {
   opacity: 0.9;
+}
+
+/* Link Lupa Password */
+.forgot-link {
+  display: block;
+  text-align: right;
+  font-size: 12px;
+  color: #007bff;
+  text-decoration: none;
+  margin: 5px 0 10px 0;
+}
+.forgot-link:hover {
+  text-decoration: underline;
 }
 
 /* Teks Agreement */
